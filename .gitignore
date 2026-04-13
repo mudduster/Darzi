@@ -1,0 +1,25 @@
+# Built outputs
+*.apk
+*.aab
+*.ap_
+build/
+app/build/
+
+# Gradle
+.gradle/
+local.properties
+
+# Keystore — do NOT commit signing keys
+*.keystore
+*.jks
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Google services (contains project keys — commit intentionally if needed)
+# google-services.json

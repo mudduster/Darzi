@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Scissors icon representing tailor app -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,36 C36,32 39,29 43,29 C47,29 50,32 50,36 C50,40 47,43 43,43 C39,43 36,40 36,36Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,36 C58,32 61,29 65,29 C69,29 72,32 72,36 C72,40 69,43 65,43 C61,43 58,40 58,36Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,41 L65,68 L72,65 L50,38Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,41 L43,68 L36,65 L58,38Z" />
+    <!-- Needle -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M50,55 L58,75 L56,76 L48,56Z" />
+</vector>

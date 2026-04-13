@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "222868412524",
+    "project_id": "darzi-app-786",
+    "storage_bucket": "darzi-app-786.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222868412524:android:4afaff941171e9faae6049",
+        "android_client_info": {
+          "package_name": "com.darzi.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmdtX8FgVw1MazRnqGl9u6XSlIJM8SfkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
